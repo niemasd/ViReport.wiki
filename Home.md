@@ -1,0 +1,1 @@
+**ViReport** is an automated workflow for performing standard viral phylogenetic analyses and generating a report. The workflow is robust in that the user can simply plug in whichever desired module implementation for each stage of the workflow.
