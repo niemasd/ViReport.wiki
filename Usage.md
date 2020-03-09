@@ -14,7 +14,7 @@ ACCTACCTACGT...
 ```
 
 ## Sample Times
-Sample times must be provided in the Tab-Separated Values (TSV) format. Specifically, it must be a TSV with 2 columns: sequence IDs (column 1) and sample times (column 2). Each sequence in the viral sequences FASTA file must have a sample time. Sample times must be provided in the ``YYYY-MM-DD`` format. If a sample time is only ``YYYY-MM``, it will be interpreted as ``YYYY-MM-01`` (i.e., the first day of the month). If a sample time is only ``YYYY``, it will be interpreted as ``YYYY-01-01`` (i.e., the first day of the year). Below is an example of a valid sample time file to pair with the example viral sequence file shown above (where ``<TAB>`` denotes a tab character, i.e., ``\t``, not the actual string "<TAB>"):
+Sample times must be provided in the Tab-Separated Values (TSV) format. Specifically, it must be a TSV with 2 columns: sequence IDs (column 1) and sample times (column 2). Each sequence in the viral sequences FASTA file must have a sample time. Sample times must be provided in the ``YYYY-MM-DD`` format. If a sample time is only ``YYYY-MM``, it will be interpreted as ``YYYY-MM-01`` (i.e., the first day of the month). If a sample time is only ``YYYY``, it will be interpreted as ``YYYY-01-01`` (i.e., the first day of the year). Below is an example of a valid sample time file to pair with the example viral sequence file shown above (where ``<TAB>`` denotes a tab character, i.e., ``\t``, not the actual string ``"<TAB>"``):
 
 ```
 influenza_sample1_USA<TAB>2020-02-25
